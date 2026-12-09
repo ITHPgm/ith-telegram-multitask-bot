@@ -36,5 +36,5 @@ async function poll() {
 process.on('SIGINT', () => { running = false; process.exit(0); });
 process.on('SIGTERM', () => { running = false; process.exit(0); });
 
-console.log('Telegram bot started in long-polling mode. Press Ctrl+C to stop.');
+console.log('Telegram bot started in long-polling mode. Press Ctrl+C to stop and exit running.');
 await poll();
